@@ -1,0 +1,20 @@
+artemisOS Torch
+
+Copyright (C) 2013 The CyanogenMod Project
+Copyright (C) 2026 Artemis Development Group
+
+This work is licensed under the GNU General Public License, version 3 only
+(GPL-3.0-only). See COPYING for the full license text.
+
+Upstream base: CyanogenMod/android_packages_apps_Torch commit
+450b3bd93a772d5c7c464842c5806f5abd5c8ad2 ("Fix crash of torch app",
+2014-01-16). Original code from Nexus One Torch by Ben Buxton, with UI
+design by David Prieto and CyanogenMod changes by Steve Kondik.
+
+Modifications for artemisOS / Android 17 were made on 2026-12-18 (source,
+manifest, resources and layout adaptation) and 2026-12-21 (Soong build
+module metadata). Modified source files carry a modification notice in
+their license header. See README.md for details and build instructions.
+
+Corresponding source:
+https://github.com/Artemis-Development-Group/android_packages_apps_Torch

@@ -1,0 +1,24 @@
+// Copyright (C) 2026 Artemis Development Group
+// Modified for artemisOS on 2026-12-21 (Android 17 Soong build metadata).
+// Licensed under GPL-3.0-only; see COPYING.
+// Soong build module for the artemisOS Torch product app.
+package {
+    default_applicable_licenses: ["artemis_cm_torch_gplv3"],
+}
+
+license {
+    name: "artemis_cm_torch_gplv3",
+    license_kinds: ["SPDX-license-identifier-GPL-3.0-only"],
+    license_text: ["COPYING"],
+}
+
+android_app {
+    name: "Torch",
+    sdk_version: "current",
+    min_sdk_version: "33",
+    target_sdk_version: "37",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    product_specific: true,
+}
